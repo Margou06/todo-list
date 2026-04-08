@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    padding: 30px;
+    width: 100%;
+    max-width: 600px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+#taskInput:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+#addBtn {
+    padding: 12px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: transform 0.2s;
+}
+#addBtn:hover {
+    transform: scale(1.02);
+}
+
+    list-style: none;
+}
+
+.task-item {
+    align-items: center;
+    padding: 12px 15px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    transition: all 0.3s;
+}
+
+    background: #e9ecef;
+    transform: translateX(5px);
+
+.task-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+.task-text {
+    flex: 1;
+    font-size: 16px;
+}
+
+.task-text.completed {
+    color: #888;
+}
+.delete-btn {
+    background: #dc3545;
+    border: none;
+    padding: 5px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+    background: #c82333;
+}
+
+.info {
+    text-align: center;
+    padding-top: 15px;
+    border-top: 2px solid #e0e0e0;
+    color: #666;
+}
+
+.info p {
+    font-size: 14px;
+}.delete-btn:hover {
+    color: white;
+
+    text-decoration: line-through;
+    color: #333;
+
+}
+    margin-right: 15px;
+}
+.task-item:hover {
+    background: #f8f9fa;
+    display: flex;
+    margin-bottom: 20px;
+#taskList {
+
