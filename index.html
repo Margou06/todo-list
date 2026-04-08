@@ -15,10 +15,18 @@
             <button id="addBtn">➕ Добавить</button>
         </div>
         
+        <div class="filter-section">
+            <button class="filter-btn" data-filter="all">Все</button>
+            <button class="filter-btn" data-filter="active">Активные</button>
+            <button class="filter-btn" data-filter="completed">Выполненные</button>
+            <button class="clear-btn" id="clearBtn">🗑 Очистить всё</button>
+        </div>
+        
         <ul id="taskList"></ul>
         
         <div class="info">
             <p>Всего задач: <span id="taskCount">0</span></p>
+            <p class="hint">💡 Подсказка: нажмите Enter для добавления, дважды кликните по задаче для редактирования</p>
         </div>
     </div>
     

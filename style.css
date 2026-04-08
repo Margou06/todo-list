@@ -32,7 +32,7 @@ h1 {
 .input-section {
     display: flex;
     gap: 10px;
-    margin-bottom: 25px;
+    margin-bottom: 20px;
 }
 
 #taskInput {
@@ -59,38 +59,91 @@ h1 {
     font-size: 16px;
     transition: transform 0.2s;
 }
+
 #addBtn:hover {
     transform: scale(1.02);
 }
 
+.filter-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.filter-btn, .clear-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.filter-btn {
+    background: #e0e0e0;
+    color: #333;
+}
+
+.filter-btn:hover {
+    background: #667eea;
+    color: white;
+}
+
+.clear-btn {
+    background: #dc3545;
+    color: white;
+}
+
+.clear-btn:hover {
+    background: #c82333;
+}
+
+#taskList {
     list-style: none;
+    margin-bottom: 20px;
+    max-height: 400px;
+    overflow-y: auto;
 }
 
 .task-item {
+    display: flex;
     align-items: center;
     padding: 12px 15px;
+    background: #f8f9fa;
     border-radius: 10px;
     margin-bottom: 10px;
     transition: all 0.3s;
 }
 
+.task-item:hover {
     background: #e9ecef;
     transform: translateX(5px);
+}
 
 .task-checkbox {
+    margin-right: 15px;
     width: 20px;
     height: 20px;
     cursor: pointer;
+}
+
 .task-text {
     flex: 1;
     font-size: 16px;
+    color: #333;
+    cursor: pointer;
 }
 
 .task-text.completed {
+    text-decoration: line-through;
     color: #888;
 }
+
 .delete-btn {
     background: #dc3545;
+    color: white;
     border: none;
     padding: 5px 12px;
     border-radius: 8px;
@@ -98,6 +151,7 @@ h1 {
     transition: background 0.3s;
 }
 
+.delete-btn:hover {
     background: #c82333;
 }
 
@@ -110,18 +164,29 @@ h1 {
 
 .info p {
     font-size: 14px;
-}.delete-btn:hover {
-    color: white;
-
-    text-decoration: line-through;
-    color: #333;
-
+    margin-bottom: 5px;
 }
-    margin-right: 15px;
-}
-.task-item:hover {
-    background: #f8f9fa;
-    display: flex;
-    margin-bottom: 20px;
-#taskList {
 
+.hint {
+    font-size: 12px !important;
+    color: #999;
+}
+
+/* Стили для скроллбара */
+#taskList::-webkit-scrollbar {
+    width: 8px;
+}
+
+#taskList::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+#taskList::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+#taskList::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
